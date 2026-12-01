@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Adɣar</title>
+    <link rel="stylesheet" href="../page css/style.css">
+</head>
+<body>
+<main class="page">
+    <h2>Contactez-nous</h2>
+    <p>Une question sur un local ou une réservation ? Écrivez-nous.</p>
+    <form data-stockage="messages" novalidate>
+        <label for="nom">nom</label>
+        <input type="text" id="nom"><p class="error" id="err-nom"></p>
+        <label for="mail">email</label>
+        <input type="email" id="mail"><p class="error" id="err-mail"></p>
+        <label for="sujet">sujet</label>
+        <input type="text" id="sujet"><p class="error" id="err-sujet"></p>
+        <label for="message">message</label>
+        <textarea id="message" rows="5"></textarea><p class="error" id="err-message"></p>
+        <div class="actions"><input type="submit" class="btn" value="Envoyer" style="width:auto"></div>
+        <p class="ok" id="succes" hidden>Message envoyé. Nous vous répondons rapidement.</p>
+    </form>
+</main>
+<script src="../page js/formulaires.js"></script>
+</body>
+</html>

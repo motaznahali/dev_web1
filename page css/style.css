@@ -1,0 +1,64 @@
+/* ===== Couleurs : rouge #930400, bleu #74a5be, crème #fff7e6 ===== */
+body { background-color: #930400; margin: 0; font-family: Georgia, "Times New Roman", serif; color: #fff7e6; }
+header { height: 70px; width: 100%; background-color: #74a5be; }
+h1 { text-align: center; color: #fff7e6; margin: 0; line-height: 70px; }
+
+/* ----- Page principale (index.html) ----- */
+.shell { height: 100vh; display: flex; flex-direction: column; }
+.layout { flex: 1; display: flex; min-height: 0; }
+nav { display: flex; flex-direction: column; gap: 14px; padding: 24px 16px; width: 230px; flex-shrink: 0; }
+nav a { background-color: #fff7e6; color: #750608; border-radius: 5px; text-decoration: none;
+        font-size: large; padding: 8px 12px; text-transform: capitalize; }
+nav a:hover { background-color: #750608; color: #fff7e6; outline: 2px solid #fff7e6; }
+section { flex: 1; min-width: 0; }
+iframe { width: 100%; height: 100%; border: 0; }
+@media (max-width: 700px) {
+    .layout { flex-direction: column; }
+    nav { width: auto; flex-direction: row; flex-wrap: wrap; padding: 10px; }
+}
+
+/* ----- Pages dans l'iframe ----- */
+.page { max-width: 900px; margin: 0 auto; padding: 24px 20px 40px; }
+.page h2 { margin-top: 0; }
+.page a { color: #fff7e6; }
+.card { background: #fff7e6; color: #3a0305; border-radius: 8px; padding: 16px; }
+.card h3 { margin: 0 0 6px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.btn { background: #74a5be; color: #1b1b1b; border: 0; border-radius: 5px; padding: 8px 16px;
+       font-size: 1rem; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn:hover { background: #fff7e6; }
+.btn.alt { background: #fff7e6; }
+
+/* Formulaires */
+label { text-transform: capitalize; display: block; margin: 14px 0 4px; font-family: 'Lucida Sans', Verdana, sans-serif; }
+input, select, textarea { width: 100%; max-width: 420px; padding: 8px; border-radius: 5px; border: 2px solid transparent;
+                          font-size: 1rem; font-family: inherit; }
+input:focus, select:focus, textarea:focus { outline: 3px solid #74a5be; }
+.invalid { border-color: #ffb3a7; background: #fff0ee; }
+.error { color: #ffd2c9; font-size: .9rem; min-height: 1.2em; margin: 2px 0 0; }
+.ok { background: #74a5be; color: #10222d; padding: 12px; border-radius: 6px; margin-top: 16px; }
+.actions { margin-top: 20px; display: flex; gap: 10px; }
+
+/* Catalogue */
+.filters { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+.filters label { margin: 0 0 4px; font-size: .9rem; }
+.filters input, .filters select { max-width: 190px; }
+.thumb { height: 120px; border-radius: 6px; margin-bottom: 10px; display: flex; align-items: flex-end; padding: 8px; color: #fff; }
+.t-meeting { background: linear-gradient(135deg, #4a7f9a, #1d3f52); }
+.t-conference { background: linear-gradient(135deg, #930400, #3a0305); }
+.t-wedding { background: linear-gradient(135deg, #b9778a, #5a2a3a); }
+.t-outdoor { background: linear-gradient(135deg, #5c8f5a, #234a26); }
+.t-studio { background: linear-gradient(135deg, #8a7f9e, #3b3450); }
+.tag { background: #74a5be; color: #10222d; border-radius: 999px; padding: 2px 10px; font-size: .8rem; margin-right: 4px; }
+.estimate { margin-top: 10px; font-size: .95rem; }
+.estimate input { width: 70px; padding: 4px; border: 1px solid #750608; }
+
+/* Profil */
+.profile { display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: center; }
+.profile img { width: 100%; aspect-ratio: 1/1; object-fit: cover; object-position: 60% 20%;
+               border: 6px solid #74a5be; border-radius: 0; }
+@media (max-width: 600px) { .profile { grid-template-columns: 1fr; } .profile img { max-width: 220px; } }
+
+/* Photos des locaux */
+.card img { width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 10px; display: block; }
+.prix { font-size: 1.1rem; margin: 8px 0 0; }

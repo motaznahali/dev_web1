@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription – Adɣar</title>
+    <link rel="stylesheet" href="../page css/style.css">
+</head>
+<body>
+<main class="page">
+    <h2>Inscription</h2>
+    <form data-stockage="inscriptions" novalidate>
+        <label for="nom">nom</label>
+        <input type="text" id="nom" autocomplete="family-name"><p class="error" id="err-nom"></p>
+        <label for="prenom">prénom</label>
+        <input type="text" id="prenom" autocomplete="given-name"><p class="error" id="err-prenom"></p>
+        <label for="mail">email</label>
+        <input type="email" id="mail" autocomplete="email"><p class="error" id="err-mail"></p>
+        <label for="tel">numéro de téléphone</label>
+        <input type="tel" id="tel" inputmode="numeric"><p class="error" id="err-tel"></p>
+        <label for="cin">cin</label>
+        <input type="text" id="cin" inputmode="numeric" maxlength="8"><p class="error" id="err-cin"></p>
+        <label for="type">type</label>
+        <select id="type">
+            <option value="">Choisir…</option>
+            <option value="club">Club</option>
+            <option value="association">Association</option>
+            <option value="societe">Société</option>
+        </select><p class="error" id="err-type"></p>
+        <label for="source">comment nous avez-vous connus ?</label>
+        <input type="text" id="source">
+        <div class="actions">
+            <input type="reset" class="btn alt" value="Annuler" style="width:auto">
+            <input type="submit" class="btn" value="Confirmer" style="width:auto">
+        </div>
+        <p class="ok" id="succes" hidden>Inscription enregistrée. Merci !</p>
+    </form>
+</main>
+<script src="../page js/formulaires.js"></script>
+</body>
+</html>
